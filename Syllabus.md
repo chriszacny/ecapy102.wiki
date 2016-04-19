@@ -13,6 +13,7 @@
 * Basic Screen Printing 
 
 ## Week 2
-** Week 1 Review
-** Introducing Your Favorite Text Editor and IDLE
-** TODO
+**Python Data Structures**
+* Week 1 Review
+* Introducing Your Favorite Text Editor and IDLE
+* TODO
