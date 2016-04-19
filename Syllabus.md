@@ -1,6 +1,9 @@
+## Week 0
+**Setup / Python 3.5 Installation**
+* See here for pre-class setup instructions.
+
 ## Week 1
-### Setup / Python 3.5 Installation
-### Computer Programming Crash Course Review: 
+**Computer Programming Crash Course Review**
 
 * Conditional / Boolean Logic
 * Loops
