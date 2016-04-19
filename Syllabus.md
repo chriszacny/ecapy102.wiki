@@ -5,8 +5,14 @@
 ## Week 1
 **Computer Programming Crash Course Review**
 
+* The Python Interpreter
 * Conditional / Boolean Logic
 * Loops
 * Variables
 * Strings
 * Basic Screen Printing 
+
+## Week 2
+** Week 1 Review
+** Introducing Your Favorite Text Editor and IDLE
+** TODO
