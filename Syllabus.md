@@ -48,11 +48,18 @@
 * Pickling
 
 ## Week 6
-**Building a Python Interface for a RESTful API**
+**Intermediate Python Concepts**
 * Week 5 Review
+* try/except/else/finally
+* List comprehensions
+* filter(), map(), zip()
+* Functional programming and lambda expressions
+* PEP8
+
+## Week 7
+**Building a Python Interface for a RESTful API**
+* Week 6 Review
 * Class project
-
-
 
 ## Week 8
 **Wrapup and Review**
