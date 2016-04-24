@@ -36,6 +36,7 @@
 **Input and Output**
 * Week 3 Review
 * File I/O
+* JSON
 * Database I/O
 
 ## Week 5
