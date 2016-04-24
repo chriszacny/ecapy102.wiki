@@ -52,13 +52,7 @@
 * Week 5 Review
 * Class project
 
-## Week 7
-**Intermediate Python Concepts**
-* Week 6 Review
-* List comprehensions
-* filter(), map(), zip()
-* Functional programming and lambda expressions
-* PEP8
+
 
 ## Week 8
 **Wrapup and Review**
