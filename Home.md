@@ -3,10 +3,7 @@
 [Syllabus](https://github.com/chriszacny/ecapy102/wiki/Syllabus)
 
 Lectures
-* WIP
-
-Homework
-* WIP
+* [Lecture 1](https://github.com/chriszacny/ecapy102/wiki/Lecture-1)
 
 Resources
 * WIP
