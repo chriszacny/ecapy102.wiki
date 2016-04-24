@@ -14,7 +14,6 @@
 
 ## Week 2
 **Python Functions and Basic Data Structures**
-* Week 1 Review
 * Introducing Your Favorite Text Editor and IDLE
 * Functions
 * Function arguments
@@ -25,7 +24,6 @@
 
 ## Week 3
 **Python Modules, Packages and Virtualenv**
-* Week 2 Review
 * Modules
 * Packages
 * Setting up a Python project with Virtualenv
@@ -34,14 +32,12 @@
 
 ## Week 4
 **Input and Output**
-* Week 3 Review
 * File I/O
 * JSON
 * Database I/O
 
 ## Week 5
 **Introdution to Classes and Object Oriented Programming**
-* Week 4 Review
 * Classes
 * Inheritance
 * Layering your Python application using classes, functions, modules and packages
@@ -49,7 +45,6 @@
 
 ## Week 6
 **Intermediate Python Concepts**
-* Week 5 Review
 * try/except/else/finally
 * List comprehensions
 * filter(), map(), zip()
@@ -58,10 +53,8 @@
 
 ## Week 7
 **Building a Python Interface for a RESTful API**
-* Week 6 Review
 * Class project
 
 ## Week 8
 **Wrapup and Review**
-* Week 7 Review
 * Concepts Review
