@@ -4,7 +4,7 @@
 
 ## Week 1
 **Computer Programming Crash Course Review**
-
+* Introductions
 * The Python Interpreter
 * Conditional / Boolean Logic
 * Loops
@@ -13,7 +13,51 @@
 * Basic Screen Printing 
 
 ## Week 2
-**Python Data Structures**
+**Python Functions and Basic Data Structures**
 * Week 1 Review
 * Introducing Your Favorite Text Editor and IDLE
-* TODO
+* Functions
+* Function arguments
+* Lists
+* Tuples
+* Dictionaries
+* Sets
+
+## Week 3
+**Python Modules, Packages and Virtualenv**
+* Week 2 Review
+* Modules
+* Packages
+* Setting up a Python project with Virtualenv
+* Distributing / releasing your project
+* Best practices
+
+## Week 4
+**Input and Output**
+* Week 3 Review
+* File I/O
+* Database I/O
+
+## Week 5
+**Introdution to Classes and Object Oriented Programming**
+* Week 4 Review
+* Classes
+* Inheritance
+* Layering your Python application using classes, functions, modules and packages
+* Pickling
+
+## Week 6
+**Building a Python Interface for a RESTful API**
+* Week 5 Review
+* Class project
+
+## Week 7
+**Intermediate Python Concepts**
+* List comprehensions
+* filter(), map(), zip()
+* Functional programming and lambda expressions
+* PEP8
+
+## Week 8
+**Wrapup and Review**
+* Concepts Review
