@@ -53,6 +53,7 @@
 
 ## Week 7
 **Intermediate Python Concepts**
+* Week 6 Review
 * List comprehensions
 * filter(), map(), zip()
 * Functional programming and lambda expressions
@@ -60,4 +61,5 @@
 
 ## Week 8
 **Wrapup and Review**
+* Week 7 Review
 * Concepts Review
