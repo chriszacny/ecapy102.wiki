@@ -18,6 +18,13 @@
     * On 'Advanced Options' make sure to select 'Install for All Users'
     * Leave everything else as default.
         ![Example](https://github.com/chriszacny/ecapy102/blob/master/wiki_resources/images/windows_python_install_adv.png)
+    * Test your new install by running cmd.exe. Then at the command prompt, type python. Verify you get something like:
+
+            Python 3.5.1 (v3.5.1:37a07cee5969, Dec  6 2015, 01:54:25) [MSC v.1900 64 bit (AMD64)] on win32
+            Type "help", "copyright", "credits" or "license" for more information.
+            >>>
+
+    * Type exit() and then ENTER to exit.
 
 ## Hacker Rank
 * Create a Hacker Rank account if you don't have one yet: https://www.hackerrank.com/
