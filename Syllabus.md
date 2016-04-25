@@ -1,11 +1,11 @@
 ## Logistics
-* Class Schedule: Thursdays 2-3 PM (Various conference rooms, check your schedule)
-* Dates: 4.28.16- 6.30.16
+* **Class Schedule:** Thursdays 2-3 PM (Various conference rooms, check your schedule)
+* **Dates:** 4.28.16- 6.30.16
     * We will not be meeting on the following dates due to conflicts:
         * 6.2.16
         * 6.23.16
-* Office Hours: Mondays 12-1 PM (Location TBD)
-* Public HipChat Room: ECAPY102
+* **Office Hours:** Mondays 12-1 PM (Location TBD)
+* **Public HipChat Room:** ECAPY102
 
 ## Week 0
 **Setup / Python 3.5 Installation**
