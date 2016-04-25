@@ -5,6 +5,7 @@ Welcome to Python 102. This course intends to explore Python in a slightly more 
 Several reasons:
 
 * It is a great beginner language. The learning curve is rather gentle. While it might not be "great" at everything, it is certainly a "decent" choice for most standard programming projects.
+* Great at manipulating and changing files, such as Excel files, csv files, etc., and sending them other places, such as email, file share, etc.
 * In my opinion, Python is an excellent "glue" or "integration" language. It is very good at implementing Enterprise Integration Patterns like moving files around, interacting with databases, and passing data to and from message busses, and much, much more. Unlike C++ or Java, it does not need to be pre-compiled; rather, it is interpreted on the fly, which can lead to very quickly written tools (this may be a negative too...)
 * Using standard frameworks, you can easily build up RESTful services, or build client APIs to consume RESTful services.
 * For personal use, you can do all kinds of neat stuff like send text messages to people, build gaming servers, automatically open and close your garage door when certain things happen in your house, that sort of stuff.
