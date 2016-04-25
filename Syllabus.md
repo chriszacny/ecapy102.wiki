@@ -5,6 +5,7 @@
         * 6.2.16
         * 6.23.16
 * Office Hours: Mondays 12-1 PM (Location TBD)
+* Public HipChat Room: ECAPY102
 
 ## Week 0
 **Setup / Python 3.5 Installation**
