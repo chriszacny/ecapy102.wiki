@@ -1,6 +1,6 @@
 # Expedia Code Academy - Python 102 Home Page
 
-* [Class Overview]()
+* [Class Overview](https://github.com/chriszacny/ecapy102/wiki/Class-Overview)
 * [Syllabus](https://github.com/chriszacny/ecapy102/wiki/Syllabus)
 
 * Lectures
