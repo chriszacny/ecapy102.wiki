@@ -12,7 +12,7 @@ Several reasons:
 
 ## Why Not Python?
 
-* Performance. Python is considerably slower than C++, Java, .NET, Go, and other precompiled languages. If performance is a concern, I would suggest looking to to one of the languages above
+* Performance. Python is considerably slower than C++, Java, .NET, Go, and other precompiled languages. If performance is a concern, I would suggest looking to one of the languages above
 * Strict Object Oriented Programming. If, in your next project, you want strictly enforced interfaces, abstract base classes, accessors, etc., Python is not for you. That said, it does do OOO fairly well for a somewhat loosely-typed language.
 * Asynchronous / Parallel programming. While there are libraries like Twisted that support taking advantage of all of your CPUs to do parallel computing, a better bet would be to take a look at something like Go or Erlang for this sort of thing.
 
