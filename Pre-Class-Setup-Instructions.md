@@ -20,4 +20,4 @@
         ![Example](https://github.com/chriszacny/ecapy102/blob/master/wiki_resources/images/windows_python_install_adv.png)
 
 ## Hacker Rank
-* Create a Hacker Rank account if you haven't already: https://www.hackerrank.com/
+* Create a Hacker Rank account if you don't have one yet: https://www.hackerrank.com/
