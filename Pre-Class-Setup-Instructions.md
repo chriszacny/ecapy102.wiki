@@ -1,4 +1,4 @@
-## OSX Instructions
+## Python Install - OSX Instructions
 * Go to https://www.python.org/
 * On the 'Downloads' tab, select the Python 3.5.1 (as of this writing) button
 * Once the dmg file finishes downloading, go ahead and run it
@@ -10,5 +10,8 @@
 * Once you've confirmed your install, type exit() or simply close Terminal.app 
 * If something goes awry, send me a message and we can work through it.
 
-## Windows Instructions
+## Python Install - Windows Instructions
 * 
+
+## Hacker Rank
+* Create a Hacker Rank account if you haven't already: https://www.hackerrank.com/
