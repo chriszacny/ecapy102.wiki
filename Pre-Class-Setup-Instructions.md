@@ -11,7 +11,7 @@
 * If something goes awry, send me a message and we can work through it.
 
 ## Python Install - Windows Instructions
-* [Windows MSI Installer](https://www.python.org/downloads/release/python-2710/) - Python 3.5
+* [Windows MSI Installer](https://www.python.org/ftp/python/3.5.1/python-3.5.1-amd64.exe) - Python 3.5
     * Need to check the install for all users box.
 * Add Python to your %PATH% Environment Variable (See Note below to easily bypass this step)
     1. win key -> <search 'thispc'> right click -> properties -> advanced system settings -> Environment Variables
