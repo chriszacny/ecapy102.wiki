@@ -35,6 +35,15 @@
 
             print(my_string[0:6])
 
-## Conditional / Boolean Logic (10 min)
-## Loops (10 min)
+## Conditional / Boolean Logic (5-10 min)
+
+* https://docs.python.org/3/tutorial/controlflow.html
+* Syntax
+
+## Loops (5-10 min)
+
+* https://docs.python.org/3/tutorial/controlflow.html
+* Syntax
+* for, while, range()
+
 ## Homework
