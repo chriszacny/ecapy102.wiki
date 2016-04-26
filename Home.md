@@ -7,4 +7,8 @@
     * [Lecture 1](https://github.com/chriszacny/ecapy102/wiki/Lecture-1)
 
 * Resources
-    * WIP
+    
+    * [Python 3.5 Tutorial](https://docs.python.org/3/tutorial/index.html)
+    * [Google's Python Class](https://developers.google.com/edu/python/)
+    * [MIT Introduction to Computer Science using Python](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00sc-introduction-to-computer-science-and-programming-spring-2011/)
+    
