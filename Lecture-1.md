@@ -12,6 +12,24 @@
     * exit out of the interpreter
 
 ## Variables and basic Strings (10 min)
+
+* https://docs.python.org/3/tutorial/introduction.html
+* Comments
+* type()
+* Integers, Floating Point, decimal module
+    * What is the type of the variable from this expression? number = 3 * 0.5
+    * https://docs.python.org/2/tutorial/floatingpoint.html
+* Strings
+    * format()
+    * Introduction to slicing
+* Practice:
+    * Create a variable as such:
+        
+            my_string = 'I like dogs'
+    * Using slicing notation, write a statement that prints 'dogs' from the string above. Here is an example where I print 'I like':
+
+            print(my_string[0:6])
+
 ## Conditional / Boolean Logic (10 min)
 ## Loops (10 min)
 ## Homework (10 min)
