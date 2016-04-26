@@ -6,6 +6,10 @@
 
 * Python Overview
 * https://docs.python.org/3/tutorial/interpreter.html
+* Practice: 
+    * Start the python interpreter
+    * print 'Hello World!' to your screen
+    * exit out of the interpreter
 
 ## Variables and basic Strings (10 min)
 ## Conditional / Boolean Logic (10 min)
