@@ -37,4 +37,4 @@
 
 ## Conditional / Boolean Logic (10 min)
 ## Loops (10 min)
-## Homework (10 min)
+## Homework
