@@ -11,7 +11,7 @@
     * print 'Hello World!' to your screen
     * exit out of the interpreter
 
-## IDLE
+## IDLE (10 min)
 
 * Opening and using IDLE 
 * Reference: https://docs.python.org/3/library/idle.html
