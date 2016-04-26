@@ -11,6 +11,10 @@
     * print 'Hello World!' to your screen
     * exit out of the interpreter
 
+## IDLE
+
+* Opening and using IDLE 
+
 ## Variables and basic Strings (10 min)
 
 * https://docs.python.org/3/tutorial/introduction.html
