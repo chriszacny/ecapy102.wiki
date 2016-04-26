@@ -39,11 +39,16 @@
 
 * https://docs.python.org/3/tutorial/controlflow.html
 * Syntax
+* Practice:
+    * Create a program that checks if 1 is less than 2. If it is, print out '1 is less than 2!'.
 
 ## Loops (5-10 min)
 
 * https://docs.python.org/3/tutorial/controlflow.html
 * Syntax
 * for, while, range()
+* Practice:
+    * Create a program that prints out all of the integers from 1 to 100.
+        * Extra credit: If the integer is 1, print 'At the bottom of the range'. If the integer is 100, print 'At the top of the range'. Else, just print the integer. 
 
 ## Homework
