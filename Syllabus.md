@@ -14,7 +14,7 @@
 ## Week 1
 **Computer Programming Crash Course Review**
 * Introductions
-* The Python Interpreter
+* The Python Interpreter and IDLE
 * Conditional / Boolean Logic
 * Loops
 * Variables
@@ -23,7 +23,7 @@
 
 ## Week 2
 **Python Functions and Basic Data Structures**
-* Introducing Your Favorite Text Editor and IDLE
+* Introducing Your Favorite Text Editor
 * Functions
 * Function arguments
 * Lists
