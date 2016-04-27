@@ -53,6 +53,8 @@
 
 ## Next Steps and Homework
 * Office Hours: TBD
+* [Hacker Rank](https://www.hackerrank.com/domains)
+    * Sign up if you haven't already and poke around in Domains. Tons of cool challenges here!
 * Essential Homework
     * https://www.hackerrank.com/challenges/py-hello-world
     * https://www.hackerrank.com/challenges/python-loops
