@@ -1,5 +1,5 @@
-## Class Overview
-## Introductions
+## Class Overview (5 min)
+## Introductions (10 min)
 
 * Lightning intros (30 seconds)
 
