@@ -68,8 +68,6 @@
                 >>> 2**3
                 8
 * Recommended Homework
-    * Make your way through the following Google Python tutorial sections:
-        * https://developers.google.com/edu/python/
-        * https://developers.google.com/edu/python/set-up
+    * Make your way through the following Google Python tutorial sections. Ignore what they say about avoiding Python 3:
         * https://developers.google.com/edu/python/introduction
         * https://developers.google.com/edu/python/strings
