@@ -51,4 +51,23 @@
     * Create a program that prints out all of the integers from 1 to 100.
         * Extra credit: If the integer is 1, print 'At the bottom of the range'. If the integer is 100, print 'At the top of the range'. Else, just print the integer. 
 
-## Homework
+## Next Steps and Homework
+* Office Hours: TBD
+* Essential Homework
+    * https://www.hackerrank.com/challenges/py-hello-world
+    * https://www.hackerrank.com/challenges/python-loops
+        * HINT: You will need to use the [input()](https://docs.python.org/3/library/functions.html#input) function to take input from the user
+        * HINT: You can calculate exponential values by using a double star. 
+
+                >>> 2**2
+                4
+                >>> 3**2
+                9
+                >>> 2**3
+                8
+* Recommended Homework
+    * Make your way through the following Google Python tutorial sections:
+        * https://developers.google.com/edu/python/
+        * https://developers.google.com/edu/python/set-up
+        * https://developers.google.com/edu/python/introduction
+        * https://developers.google.com/edu/python/strings
