@@ -16,7 +16,7 @@
 * Opening and using IDLE 
 * Reference: https://docs.python.org/3/library/idle.html
 
-## Variables and basic Strings (10 min)
+## Variables, Primitive Data Types and basic Strings (10 min)
 
 * https://docs.python.org/3/tutorial/introduction.html
 * Comments
