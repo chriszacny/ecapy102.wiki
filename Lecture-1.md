@@ -71,3 +71,4 @@
     * Make your way through the following Google Python tutorial sections. Ignore what they say about avoiding Python 3:
         * https://developers.google.com/edu/python/introduction
         * https://developers.google.com/edu/python/strings
+        * Exercise File: https://developers.google.com/edu/python/google-python-exercises.zip
