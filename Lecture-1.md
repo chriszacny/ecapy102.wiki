@@ -20,14 +20,17 @@
 ## Variables, Primitive Data Types and basic Strings (20 min)
 
 * https://docs.python.org/3/tutorial/introduction.html
-* Comments
+* Arithmetic operators ( +, -, **, %, *** )
 * type()
 * Integers, Floating Point, decimal module
     * What is the type of the variable from this expression? number = 3 * 0.5
     * https://docs.python.org/2/tutorial/floatingpoint.html
+
 * Strings
     * format()
     * Introduction to slicing
+* Taking input from the user (aka STDIN buffer)
+* Comments in code: # and """ """
 * Practice:
     * Create a variable as such:
         
@@ -42,3 +45,9 @@
     * Sign up if you haven't already and poke around in Domains. Tons of cool challenges here!
 * Essential Homework
     * https://www.hackerrank.com/challenges/py-hello-world
+    * https://www.hackerrank.com/challenges/python-raw-input
+    * https://www.hackerrank.com/challenges/python-arithmetic-operators
+* Extra Credit
+    * https://www.hackerrank.com/challenges/python-division
+    * https://www.hackerrank.com/challenges/python-mod-divmod
+    * https://www.hackerrank.com/challenges/python-power-mod-power
