@@ -15,15 +15,13 @@
 **Computer Programming Crash Course Review**
 * Introductions
 * The Python Interpreter and IDLE
-* Conditional / Boolean Logic
-* Loops
-* Variables
-* Strings
-* Basic Screen Printing 
+* Variables, Primitive Data Types and basic Strings
 
 ## Week 2
 **Python Functions and Basic Data Structures**
 * Introducing Your Favorite Text Editor
+* Conditional / Boolean Logic
+* Loops
 * Functions
 * Function arguments
 * Lists
