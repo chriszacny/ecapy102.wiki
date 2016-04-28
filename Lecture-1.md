@@ -1,12 +1,12 @@
-## Class Overview (5 min)
+## Class Overview
 
 ![Python Learning Roadmap](https://github.com/chriszacny/ecapy102/blob/master/wiki_resources/images/pymap.png)
 
-## Introductions (10 min)
+## Introductions
 
-* Lightning intros (30 seconds)
+* Lightning intros
 
-## The Python REPL / Interpreter and Basic Screen Printing (10 min)
+## The Python REPL / Interpreter and Basic Screen Printing
 
 * Python Overview
 * https://docs.python.org/3/tutorial/interpreter.html
@@ -15,12 +15,12 @@
     * print 'Hello World!' to your screen
     * exit out of the interpreter
 
-## IDLE (5-10 min)
+## IDLE
 
 * Opening and using IDLE 
 * Reference: https://docs.python.org/3/library/idle.html
 
-## Variables, Primitive Data Types and basic Strings (20 min)
+## Variables, Primitive Data Types and basic Strings
 
 * https://docs.python.org/3/tutorial/introduction.html
 * Arithmetic operators ( +, -, **, %, *** )
