@@ -30,6 +30,7 @@
     * https://docs.python.org/2/tutorial/floatingpoint.html
 
 * Strings
+    * https://docs.python.org/3/library/string.html
     * format()
     * Introduction to slicing
 * Taking input from the user (aka STDIN buffer)
