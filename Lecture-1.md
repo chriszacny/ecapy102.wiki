@@ -22,7 +22,7 @@
 
 ## Variables, Primitive Data Types and basic Strings
 
-* https://docs.python.org/3/tutorial/introduction.html
+* https://docs.python.org/3/library/stdtypes.html#built-in-types
 * Arithmetic operators ( +, -, **, %, *** )
 * type()
 * Integers, Floating Point, decimal module
