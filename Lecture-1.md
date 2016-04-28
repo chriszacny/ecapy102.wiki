@@ -6,7 +6,7 @@
 
 * Lightning intros (30 seconds)
 
-## The Python Interpreter and Basic Screen Printing (10 min)
+## The Python REPL / Interpreter and Basic Screen Printing (10 min)
 
 * Python Overview
 * https://docs.python.org/3/tutorial/interpreter.html
