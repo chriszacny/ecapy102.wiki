@@ -60,7 +60,20 @@
 * List syntax
     * my_list = [] # creation of empty list
     * another_list = [1,2,3]
+* Accessing list data
+    * Use [] notation, similar to Java / C++. 
+
+            >>> my_list = ['red', 'blue']
+            >>> print(my_list[1])
+        
 * Lists support slicing and many of the same functions strings support such as the len() function
+
+        >>> my_list = ['red', 'blue', 'yellow', 'orange']
+        >>> print(my_list[0:2])
+        ['red', 'blue']
+        >>> print(len(my_list[0:2]))
+        2
+
 * You can also easily combine two lists:
 
         >>> list_one = ['red', 'green']
