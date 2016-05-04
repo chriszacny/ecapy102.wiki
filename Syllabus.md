@@ -55,6 +55,7 @@
 
 ## Week x
 **Intermediate Python Concepts**
+* Software Design Patterns in Python
 * try/except/else/finally
 * List comprehensions
 * filter(), map(), zip()
