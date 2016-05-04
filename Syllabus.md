@@ -28,7 +28,7 @@
 
 ## Week x
 **Python Data Structures**
-* More lists
+* Functions in depth
 * Tuples
 * Dictionaries
 * Sets
