@@ -38,6 +38,15 @@
         ...
         More 
 
+* Python indenting and scope
+
+    * Will the print statement below work? Try it!
+
+            >>> if 1 == 1:
+            ...     asdf = 1234
+            ... 
+            >>> print(asdf)
+
 * Equality in Python
     * 'is' vs '=='
         * "You use == when comparing values and is when comparing identities."
@@ -91,4 +100,5 @@
 
 
 ## Loops
-temp
+    for VARIABLE_NAME in some_iterable_collection:
+        do something
