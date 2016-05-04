@@ -23,8 +23,7 @@
 * Conditional / Boolean Logic
 * Lists
 * Loops
-* Functions
-* Function arguments
+* Introduction to Functions
 
 ## Week x
 **Python Data Structures**
