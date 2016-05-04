@@ -39,7 +39,7 @@
 * Equality in Python
     * 'is' vs '=='
         * "You use == when comparing values and is when comparing identities."
-            * Paraphrased from (http://stackoverflow.com/questions/2988017/string-comparison-in-python-is-vs)[http://stackoverflow.com/questions/2988017/string-comparison-in-python-is-vs]
+            * Paraphrased from [http://stackoverflow.com/questions/2988017/string-comparison-in-python-is-vs](http://stackoverflow.com/questions/2988017/string-comparison-in-python-is-vs)
     * Boolean comparison
     * 'None'
     * 'id()' function
