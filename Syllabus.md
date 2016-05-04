@@ -26,7 +26,7 @@
 * Functions
 * Function arguments
 
-## Week 3
+## Week x
 **Python Data Structures**
 * More lists
 * Tuples
@@ -42,19 +42,19 @@
 * Distributing / releasing your project
 * Best practices
 
-## Week 4
+## Week x
 **Input and Output**
 * File I/O
 * Database I/O
 
-## Week 5
+## Week x
 **Introdution to Classes and Object Oriented Programming**
 * Classes
 * Inheritance
 * Layering your Python application using classes, functions, modules and packages
 * Pickling
 
-## Week 6
+## Week x
 **Intermediate Python Concepts**
 * try/except/else/finally
 * List comprehensions
@@ -62,10 +62,10 @@
 * Functional programming and lambda expressions
 * PEP8
 
-## Week 7
+## Week x
 **Building a Python Interface for a RESTful API**
 * Class project
 
-## Week 8
+## Week x
 **Wrapup and Review**
 * Concepts Review
