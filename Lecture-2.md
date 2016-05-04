@@ -169,4 +169,12 @@
                 return 'Greater than or equal'
 
 ## Homework
-In the github repo, take a look at ASDF
+* Go through the google tutorial: [https://developers.google.com/edu/python/lists#for-and-in](https://developers.google.com/edu/python/lists#for-and-in)
+* Copy this file, list1.py, to a location on your machine. 
+    * https://github.com/chriszacny/ecapy102/blob/master/google-python-exercises/basic/list1.py
+    * I'd suggest a working copy area of some sort.
+* Modify list1.py such that the first two tests in it pass. 
+    * You can run list1.py by running your python interpreter followed by the file. Example:
+
+            python3 list1.py 
+* Extra credit: Read about [tuples](https://docs.python.org/3/library/stdtypes.html#tuple) and the [sorted function](https://docs.python.org/3/library/functions.html#sorted), and modify list1.py such that ALL tests pass.
