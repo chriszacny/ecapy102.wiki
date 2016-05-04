@@ -18,7 +18,7 @@
 * Variables, Primitive Data Types and basic Strings
 
 ## Week 2
-**Python Functions and Basic Data Structures**
+**Computer Programming Crash Course Review II**
 * Introducing Your Favorite Text Editor
 * Conditional / Boolean Logic
 * Lists
