@@ -3,7 +3,7 @@
 * Strings
     * Built-in function for determining length: len()
     * Slicing
-    * Helpful functions (paraphrased from [https://developers.google.com/edu/python/strings#devsite_header_3](https://developers.google.com/edu/python/strings#devsite_header_3)):
+    * Helpful string methods (paraphrased from [https://developers.google.com/edu/python/strings#devsite_header_3](https://developers.google.com/edu/python/strings#devsite_header_3)):
         * s.lower(), s.upper() -- returns the lowercase or uppercase version of the string
         * s.strip() -- returns a string with whitespace removed from the start and end
         * s.isalpha()/s.isdigit()/s.isspace()... -- tests if all the string chars are in the various character classes
