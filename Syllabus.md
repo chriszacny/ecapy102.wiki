@@ -21,8 +21,8 @@
 **Python Functions and Basic Data Structures**
 * Introducing Your Favorite Text Editor
 * Conditional / Boolean Logic
-* Loops
 * Lists
+* Loops
 * Functions
 * Function arguments
 
