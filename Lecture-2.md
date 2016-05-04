@@ -20,7 +20,7 @@
 * PyCharm
 * Sublime Text, Atom, etc.
 
-## Conditional / Boolean Logic
+## Conditional / Boolean Logic / Variable Scoping
 
 * if statement syntax
 
@@ -37,15 +37,6 @@
         ...     print 'More'
         ...
         More 
-
-* Python indenting and scope
-
-    * Will the print statement below work? Try it!
-
-            >>> if 1 == 1:
-            ...     asdf = 1234
-            ... 
-            >>> print(asdf)
 
 * Equality in Python
     * 'is' vs '=='
@@ -65,6 +56,22 @@
                 140377302549352
                 >>> id(test3)
                 140377302549352
+
+* Python indenting and scope
+
+    * Will the print statement below work? Try it!
+
+            >>> if 1 == 1:
+            ...     asdf = 1234
+            ... 
+            >>> print(asdf)
+
+    * LEGB Rule - paraphrased from: [http://stackoverflow.com/questions/291978/short-description-of-python-scoping-rules](http://stackoverflow.com/questions/291978/short-description-of-python-scoping-rules).
+        * L, Local — Names assigned in any way within a function (def or lambda)), and not declared global in that function.
+        * E, Enclosing function locals — Name in the local scope of any and all enclosing functions (def or lambda), from inner to outer.
+        * G, Global (module) — Names assigned at the top-level of a module file, or declared global in a def within the file.
+        * B, Built-in (Python) — Names preassigned in the built-in names module : open,range,SyntaxError,...
+
 
 ## Lists
 * List syntax
