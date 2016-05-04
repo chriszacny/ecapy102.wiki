@@ -22,15 +22,20 @@
 * Introducing Your Favorite Text Editor
 * Conditional / Boolean Logic
 * Loops
+* Lists
 * Functions
 * Function arguments
-* Lists
+
+## Week 3
+**Python Data Structures**
+* More lists
 * Tuples
 * Dictionaries
 * Sets
+* JSON
 
-## Week 3
-**Python Modules, Packages and Virtualenv**
+## Week x
+**Modules, Packages and Virtualenv**
 * Modules
 * Packages
 * Setting up a Python project with Virtualenv
@@ -40,7 +45,6 @@
 ## Week 4
 **Input and Output**
 * File I/O
-* JSON
 * Database I/O
 
 ## Week 5
