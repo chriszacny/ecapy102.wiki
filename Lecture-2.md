@@ -168,6 +168,14 @@
             else:
                 return 'Greater than or equal'
 
+* Functions are [first class objects](http://stackoverflow.com/questions/245192/what-are-first-class-objects) and can be assigned to variables and such:
+
+        def my_function(an_integer):
+            print(an_integer)
+
+        function_pointer = my_function
+        print(function_pointer(1234))
+
 ## Homework
 * Go through this google tutorial on lists and loops: [https://developers.google.com/edu/python/lists](https://developers.google.com/edu/python/lists)
 * Copy the contents of this file, list1.py, to a location on your machine. 
