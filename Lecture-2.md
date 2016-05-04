@@ -169,7 +169,7 @@
                 return 'Greater than or equal'
 
 ## Homework
-* Go through this google tutorial on lists and loops: [https://developers.google.com/edu/python/lists#for-and-in](https://developers.google.com/edu/python/lists#for-and-in)
+* Go through this google tutorial on lists and loops: [https://developers.google.com/edu/python/lists](https://developers.google.com/edu/python/lists)
 * Copy the contents of this file, list1.py, to a location on your machine. 
     * https://github.com/chriszacny/ecapy102/blob/master/google-python-exercises/basic/list1.py
     * I'd suggest a working copy area of some sort.
