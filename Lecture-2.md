@@ -139,3 +139,34 @@
             some repeatable operation
 
 * break and continue
+
+## Introduction to Functions
+
+* What is a function?
+    * Mathematics: "In mathematics, a function is a relation between a set of inputs and a set of permissible outputs with the property that each input is related to exactly one output. An example is the function that relates each real number x to its square x^2."
+
+        * [https://en.wikipedia.org/wiki/Function_(mathematics)](https://en.wikipedia.org/wiki/Function_(mathematics))
+
+    * My take: a function defines a reusable algorithm.
+
+* Creating a Function in Python
+
+        def my_function():        
+            print('Hello world!')
+
+* Function arguments (basic explanation)
+
+        def my_function(an_integer):
+            print(an_integer)
+
+* Exiting a function
+
+        def my_function(an_integer):
+            i = 0
+            if i < an_integer:
+                return 'Less'
+            else:
+                return 'Greater than or equal'
+
+# Homework
+In the github repo, take a look at ASDF
