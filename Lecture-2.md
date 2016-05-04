@@ -137,3 +137,5 @@
 
         while True:
             some repeatable operation
+
+* break and continue
