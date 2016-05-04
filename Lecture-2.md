@@ -129,7 +129,7 @@
         while True:
             some repeatable operation
 
-* Helpful list methods, paraphrased [https://developers.google.com/edu/python/lists#while-loop](https://developers.google.com/edu/python/lists#while-loop)
+* Helpful list methods, paraphrased from: [https://developers.google.com/edu/python/lists#while-loop](https://developers.google.com/edu/python/lists#while-loop)
     * list.append(elem) -- adds a single element to the end of the list. Common error: does not return the new list, just modifies the original.
     * list.insert(index, elem) -- inserts the element at the given index, shifting elements to the right.
     * list.extend(list2) adds the elements in list2 to the end of the list. Using + or += on a list is similar to using extend().
