@@ -1,6 +1,7 @@
 ## Last Week Review
 
 * Strings
+    * Built-in function for determining length: len()
     * Slicing
     * Helpful functions (paraphrased from [https://developers.google.com/edu/python/strings#devsite_header_3](https://developers.google.com/edu/python/strings#devsite_header_3)):
         * s.lower(), s.upper() -- returns the lowercase or uppercase version of the string
@@ -56,7 +57,24 @@
                 140377302549352
 
 ## Lists
-temp
+* List syntax
+    * my_list = [] # creation of empty list
+    * another_list = [1,2,3]
+* Lists support slicing and many of the same functions strings support such as the len() function
+* You can also easily combine two lists:
+
+        >>> list_one = ['red', 'green']
+        >>> list_two = ['yellow', 'blue']
+        >>> combine_list = list_one + list_two
+        >>> print(combine_list)
+        ['red', 'green', 'yellow', 'blue']
+
+* Mixing types in a list (I don't recommend doing this):
+
+        >>> list_one = ['red', 1, True]
+        >>> print(list_one)
+        ['red', 1, True]
+
 
 ## Loops
 temp
