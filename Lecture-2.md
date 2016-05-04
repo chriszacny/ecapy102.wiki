@@ -107,5 +107,22 @@
 
 
 ## Loops
-    for VARIABLE_NAME in some_iterable_collection:
-        do something
+* for loops
+
+        for VARIABLE_NAME in some_iterable_collection:
+            do something
+
+        for i in range(0,10):
+            print(i)
+
+* while loops
+
+        i = 1
+        while i < 10:
+            print(i)
+            i += 1
+
+* Infinite loop:
+
+        while True:
+            some repeatable operation
