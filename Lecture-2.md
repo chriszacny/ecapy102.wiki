@@ -174,7 +174,10 @@
             print(an_integer)
 
         function_pointer = my_function
-        print(function_pointer(1234))
+        function_pointer(1234)
+
+    * It may not look like it now, but this is an extraordinarily useful pattern in software engineering. It allows for implementation of the [Strategy Design Pattern](https://en.wikipedia.org/wiki/Strategy_pattern). We will talk about design patterns in Python later in the class.
+    * It is also required for using things like the sorted() function.
 
 ## Homework
 * Go through this google tutorial on lists and loops: [https://developers.google.com/edu/python/lists](https://developers.google.com/edu/python/lists)
