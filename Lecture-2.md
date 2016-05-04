@@ -12,9 +12,51 @@
         * s.split('delim') -- returns a list of substrings separated by the given delimiter. The delimiter is not a regular expression, it's just text. 'aaa,bbb,ccc'.split(',') -> ['aaa', 'bbb', 'ccc']. As a convenient special case s.split() (with no arguments) splits on all whitespace chars.
         * s.join(list) -- opposite of split(), joins the elements in the given list together using the string as the delimiter. e.g. '---'.join(['aaa', 'bbb', 'ccc']) -> aaa---bbb---ccc
 
-* Python Text Editors / IDEs
-    * IDLE
-    * PyCharm
-    * Sublime Text, Atom, etc.
+## Python Text Editors / IDEs
 
-* 
+* IDLE
+* PyCharm
+* Sublime Text, Atom, etc.
+
+## Conditional / Boolean Logic
+
+* if statement syntax
+
+        >>> x = int(raw_input("Please enter an integer: "))
+        Please enter an integer: 42
+        >>> if x < 0:
+        ...     x = 0
+        ...     print 'Negative changed to zero'
+        ... elif x == 0:
+        ...     print 'Zero'
+        ... elif x == 1:
+        ...     print 'Single'
+        ... else:
+        ...     print 'More'
+        ...
+        More 
+
+* Equality in Python
+    * 'is' vs '=='
+        * "You use == when comparing values and is when comparing identities."
+            * Paraphrased from (http://stackoverflow.com/questions/2988017/string-comparison-in-python-is-vs)[http://stackoverflow.com/questions/2988017/string-comparison-in-python-is-vs]
+    * Boolean comparison
+    * 'None'
+    * 'id()' function
+        * Memory address of the object
+
+                >>> test1 = 1
+                >>> test2 = test1
+                >>> test3 = test2
+                >>> id(test1)
+                140377302549352
+                >>> id(test2)
+                140377302549352
+                >>> id(test3)
+                140377302549352
+
+## Lists
+temp
+
+## Loops
+temp
