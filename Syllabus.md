@@ -25,13 +25,12 @@
 * Loops
 * Introduction to Functions
 
-## Week x
-**Python Data Structures**
+## Week 3
+**Python Data Structures and Functions**
+* Script Structure Best Practices
+* Data Structures
 * Functions in depth
-* Tuples
-* Dictionaries
-* Sets
-* JSON
+* Functional Programming by Example - sorted()
 
 ## Week x
 **Modules, Packages and Virtualenv**
