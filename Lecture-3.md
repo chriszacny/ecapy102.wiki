@@ -85,7 +85,7 @@
 
             example(1,2)
 
-## Functional Programming - a Mental Shift
+## Functional Programming by Example - sorted()
 
 * As a review from last week, I mentioned that functions are first class objects and that they could be assigned to variables.
 
@@ -95,9 +95,8 @@
         function_pointer = my_function
         function_pointer(1234)
 
-* Python takes advantage of functional programming in several key ways. One of them, is its very own sorted() function.
+* This is an example of **functional programming**. Python takes advantage of functional programming in several key ways. One of them, is its very own sorted() function.
 
-        def my_function(an_integer):
-            print(an_integer)
+        
 
         
