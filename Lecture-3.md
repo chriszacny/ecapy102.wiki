@@ -17,7 +17,24 @@
 
 * Lists
 * Dictionaries
+    * Based on core computer science concept - [Hash Tables](https://en.wikipedia.org/wiki/Hash_table). Or, more simply a key-value pair data structure.
+    * Defined using braces - {}
+
+            my_dictionary = {}
+            my_dictionary['key_number_one'] = 1234
+            my_dictionary['key_number_two'] = 5678
+            print(my_dictionary['key_number_one'])
+
+    * Very useful data structure. Used in conjunction with lists to implement JSON in Python.
+    * Keep in mind that a dictionary is unordered.
+
 * Tuples
+    * Defined using parentheses - ()
+
+            my_tuple = ('asdf', 'qwerty')
+            print(my_tuple[0])
+
+    * Tuples are similar to lists, but they are immutable, meaning, they can't be modified after they are defined
 
 ## Functions In Depth
 
