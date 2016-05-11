@@ -95,8 +95,38 @@
         function_pointer = my_function
         function_pointer(1234)
 
-* This is an example of **functional programming**. Python takes advantage of functional programming in several key ways. One of them, is its very own sorted() function.
+* This is an example of **functional programming**. Python takes advantage of functional programming in several key ways. One of them, is its very own sorted() function. As a simple example, here is how sorted() works without using functional programming:
 
-        
+        >>> my_list = [('red', 3), ('blue', 7), ('green', 1)]
+        >>> sorted(my_list)
+        [('blue', 7), ('green', 1), ('red', 3)]
+
+* So by default, the sorted() function is looking at the first entity in each tuple, and is sorting by that. But what if we want to define our own sorting behavior, in that, we want to sort by the second element in the tuple? For that, we need to define a custom "key" function.
+
+        >>> my_list = [('red', 3), ('blue', 7), ('green', 1)]
+        >>> sorted(my_list, key=a_sorting_function)
+
+    The value of the key parameter should be a function that takes a single argument and returns a key to use for sorting purposes. But what does the function look like?
+
+        def a_sorting_function(input_record):
+            return input_record[1]
+
+        my_list = [('red', 3), ('blue', 7), ('green', 1)]
+        sorted(my_list, key=a_sorting_function)
+        [('green', 1), ('red', 3), ('blue', 7)]
+
+    So effectively, we are giving it the record to do the sorting by. 
+
+    Finally, you can reverse a sort by using the reverse keyword argument:
+
+        def a_sorting_function(input_record):
+            return input_record[1]
+
+        my_list = [('red', 3), ('blue', 7), ('green', 1)]
+        sorted(my_list, key=a_sorting_function, reverse=True)
+        [('blue', 7), ('red', 3), ('green', 1)]
+
+## Homework
+temp
 
         
