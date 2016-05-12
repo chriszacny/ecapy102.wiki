@@ -140,6 +140,19 @@
         sorted(my_list, key=a_sorting_function, reverse=True)
         [('blue', 7), ('red', 3), ('green', 1)]
 
+## If we have time
+* List comprehensions
+
+    * A list comprehension consists of brackets containing an expression followed by a for clause, then zero or more for or if clauses
+
+            squares = [x**2 for x in range(10)]
+
+* Lambda Expressions
+
+    * Small anonymous functions can be created with the lambda keyword. This function returns the sum of its two arguments: 
+
+            lambda a, b: a+b
+
 ## Homework
 temp
 
