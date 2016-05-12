@@ -155,7 +155,7 @@
 
 * Sets
 
-    * Unordered collection
+    * Unordered collection, no duplicates.
     * {'asdf','qwerty'} or set()
         * I don't like using curly braces when creating sets. It is too much like a dictionary. In fact, if you just do {} that creates a dictionary, not a set. Please use the set() function instead.
 
