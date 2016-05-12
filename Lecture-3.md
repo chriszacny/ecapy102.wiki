@@ -154,6 +154,9 @@
             lambda a, b: a+b
 
 ## Homework
-temp
+
+* https://www.hackerrank.com/challenges/python-tuples
+* Read through this and follow the instructions regarding typing out the program: http://learnpythonthehardway.org/book/ex39.html
+* Pick and choose three exercises to solve: http://www.w3resource.com/python-exercises/python-functions-exercises.php
 
         
