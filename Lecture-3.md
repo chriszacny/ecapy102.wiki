@@ -158,5 +158,7 @@
 * https://www.hackerrank.com/challenges/python-tuples
 * Read through this and follow the instructions regarding typing out the program: http://learnpythonthehardway.org/book/ex39.html
 * Pick and choose three exercises to solve: http://www.w3resource.com/python-exercises/python-functions-exercises.php
+    * Don't pick 1, 2, or 3. These are too easy.
+* The goal with these are to get you to practice typing Python code. Try to get 1-3+ hours of practice in with this homework.
 
         
