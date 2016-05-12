@@ -44,6 +44,7 @@
 **Input and Output**
 * File I/O
 * Database I/O
+* Command Line Arguments
 
 ## Week x
 **Introdution to Classes and Object Oriented Programming**
