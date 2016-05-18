@@ -1,6 +1,6 @@
 ## Last Week Review
 
-* Keyword Arguments Review
+* Keyword Arguments Example / Review
 * Homework review
 * Functional Programming by Example
 
