@@ -11,6 +11,8 @@ Definitions
 * Package: A directory of Python modules.
 * Module: A Python source file.
 
+![Figure 1](https://github.com/chriszacny/ecapy102/blob/master/wiki_resources/images/packages_and_modules.png)
+
 Overview
 * pip
 * __init__.py
