@@ -1,8 +1,9 @@
 ## Last Week Review
 
+* Functional Programming by Example
 * Keyword Arguments Example / Review
 * Homework review
-* Functional Programming by Example
+
 
 ## Packages and Modules
 
