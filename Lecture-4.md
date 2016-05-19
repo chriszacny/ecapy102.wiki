@@ -22,26 +22,62 @@ Definitions
 
             import os
             print(os.path.dirname('/usr/bin'))
+    * shutil
     * math
     * sys
-    * shutil
-    * datetime
 
-Overview
-* pip
+* from and import keywords
+
+* Community Modules
+
+    * https://pypi.python.org/pypi
+    * To install a module into your Python environment, use the pip tool. In our case, pip3
+
+        pip install requests
+
+    * Once installed, you can use it per its documentation in your scripts. Usually, you just import it.
+    * Modules are carefully versioned in pypi. Thus, you have the ability to get particular versions. What if you want to test more than one version at once?
+
+## Setting up a Python Virtualenv
+
+* Make sure you have virtualenv by running virtualenv on your command prompt
+* If you run that, and don't have it, you need to do:
+
+        pip install virtualenv
+
+* Windows users, if the directory isn't in your PATH environment variable you may need to run pip from its installed location.
+* Now, create a new folder in your Users directory. Call it something like test_python_virtual_env.
+* Then do:
+        
+        virtualenv -p python3 /Users/czacny/test_python_virtual_env
+
+* You should get something like:
+
+        Running virtualenv with interpreter /Library/Frameworks/Python.framework/Versions/3.5/bin/python3
+        Using base prefix '/Library/Frameworks/Python.framework/Versions/3.5'
+        New python executable in /Users/czacny/test_python_virtual_env/bin/python3
+        Also creating executable in /Users/czacny/test_python_virtual_env/bin/python
+        Installing setuptools, pip...done.
+
+* Now you can do /Users/czacny/test_python_virtual_env/bin/python to run your individual python environment. You can create as many virtual environments as you want. And you can use the pip that gets installed with each to install different versions of modules to different environments, should you choose to do that.
+
+* Recognize and be cognizant of which Python interpreter / tool you are using. When in doubt, fully qualify it like:
+
+    * /Users/czacny/test_python_virtual_env/bin/python
+
+* Instead of:
+
+    * python
+
 * __init__.py
 * .pyc files
 * site-packages
 * pythonpath.pth
 * py-py
 
-## Setting up a Python project with Virtualenv
+## Creating your own Python Package
 
-* temp
-
-## Distributing / releasing your project
-
-* temp
+* 
 
 ## Best practices
 
@@ -51,11 +87,14 @@ Overview
 
 ## Homework
 * Register for Expedia's Public API sites if you haven't: http://hackathon.expedia.com/directory
-* Test out a hotel search using the UI
+* Test out a hotel search using a command line tool like cURL
+
+        curl 'http://terminal2.expedia.com:80/x/hotels?maxhotels=10&location=47.6063889%2C-122.3308333&radius=5km&apikey=PASTE_YOUR_KEY_HERE'
+
 * Create a Python virtualenv for yourself using the above directions
 * Use pip to install the "requests" module into your virtualenv
 * Now, create a test application in the Expedia public API site. Submit some test requests to the site using the UI. Take note of the API "key" associated with your application
-* Now that you have the API "key", you can use python to programmatically pull data from the API. 
+* Now that you have the API "key", you can use python to programmatically pull data from the Expedia API. 
 ** Do this, and take a look at the data in PyCharm's debugger. Spend some time trying to manipulate the data, and print different representations of it to the screen.
 
         
