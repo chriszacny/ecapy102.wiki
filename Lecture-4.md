@@ -77,13 +77,16 @@ Definitions
 
 ## Creating your own Python Package
 
-* 
+* Start by creating a package directory camel case, such as: MyTestPackage.
+* Next, in this directory, create a README file, that explains installation instructions, and a requirements.txt file that an installer can use to install the requirements your module depends on via:
 
-## Best practices
+        pip install -r requirements.txt
 
-* temp
-
-## Our Current Python Toolbelt
+* Now, create a subdirectory called my_test_package
+* In that directory, create an empty file called __init__.py
+* Also create a tests directory
+* Now, you can begin to create module files  
+* Development Methodology: Typically you would begin by writing a test case that your module attempts to solve, for example calling an API. You'd do this in a new module in the tests directory. You would then run those tests and initially they would fail because you hadn't developed the module yet. You would write the module to conform to the test cases until they ultimately passed. This is known as Test Driven Development. 
 
 ## Homework
 * Register for Expedia's Public API sites if you haven't: http://hackathon.expedia.com/directory
