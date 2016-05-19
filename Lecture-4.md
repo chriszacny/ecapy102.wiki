@@ -7,7 +7,13 @@
 
 ## Packages and Modules
 
-* temp
+* Overview
+* pip
+* __init__.py
+* .pyc files
+* site-packages
+* pythonpath.pth
+* py-py
 
 ## Setting up a Python project with Virtualenv
 
