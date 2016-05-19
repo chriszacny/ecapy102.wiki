@@ -13,6 +13,20 @@ Definitions
 
 ![Figure 1](https://github.com/chriszacny/ecapy102/blob/master/wiki_resources/images/packages_and_modules.png)
 
+* Using Standard Library Modules
+    * datetime
+
+            datetime.datetime.now()
+
+    * os
+
+            import os
+            print(os.path.dirname('/usr/bin'))
+    * math
+    * sys
+    * shutil
+    * datetime
+
 Overview
 * pip
 * __init__.py
