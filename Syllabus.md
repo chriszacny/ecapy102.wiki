@@ -32,15 +32,14 @@
 * Functions in depth
 * Functional Programming by Example - sorted()
 
-## Week x
+## Week 4
 **Modules, Packages and Virtualenv**
 * Modules
 * Packages
 * Setting up a Python project with Virtualenv
-* Distributing / releasing your project
 * Best practices
 
-## Week x
+## Week 5
 **Input and Output**
 * File I/O
 * Database I/O
