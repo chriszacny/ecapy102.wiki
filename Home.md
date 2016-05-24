@@ -8,6 +8,7 @@
     * [Lecture 2](https://github.com/chriszacny/ecapy102/wiki/Lecture-2)
     * [Lecture 3](https://github.com/chriszacny/ecapy102/wiki/Lecture-3)
     * [Lecture 4](https://github.com/chriszacny/ecapy102/wiki/Lecture-4)
+    * [Lecture 5](https://github.com/chriszacny/ecapy102/wiki/Lecture-5)
 
 * Resources
     
