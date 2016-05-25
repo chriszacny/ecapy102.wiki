@@ -69,12 +69,6 @@ Definitions
 
     * python
 
-* __init__.py
-* .pyc files
-* site-packages
-* pythonpath.pth
-* py-py
-
 ## Creating your own Python Package
 
 * Start by creating a package directory camel case, such as: MyTestPackage.
