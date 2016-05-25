@@ -6,6 +6,8 @@
     * If you'd rather distribute the entire interpreter, the other technology to consider would be Docker.
 * Python by example - mechanize
 * Revisiting if \__name__ == '\__main__'
+* site-packages
+* pythonpath.pth
 
 ## Notes
 
