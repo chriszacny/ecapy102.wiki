@@ -2,12 +2,15 @@
 
 * Lambda expressions
 
-        #This function:
+        # This function:
         def f(x): 
             return x**2
 
-        #Is equivalent in functionality to:
+        # Is equivalent in functionality to:
         g = lambda x : x**2
+
+        # A lambda with no arguments:
+        h = lambda: print('Test!')
         
     * Lambdas are simply a way to construct anonymous functions, if you wish to do that. They can also make passing functions to other functions, such as sorted(), much more concise.
 
@@ -16,6 +19,24 @@
     * In theory, re-create the virtualenv in production, with a requirements.txt file. Then pip install -r requirements.txt. If internet access is not possible, stand up a local PyPi server so pip can install from that repo (vs the standard internet based instance) 
     * If you'd rather distribute the entire interpreter, the other technology to consider would be Docker.
 * Revisiting if \__name__ == '\__main__'
+    * This block of code is used to define an entry point into your program, but it primarily helps with the following situation. Using the code below, Developer 'A' is working on hello.py, and needs a module from Developer 'B', second_module.py. Developer 'B' develops second_module.py and passes it off to Developer 'A' to use. Developer 'A' does not inspect the code and happily attempts to import it in their hello.py module. Notice I am __not__ using the if \__name__ == '\__main__' code below. Try running 'python3 hello.py' and see what happens.
+
+            hello.py
+                import second_module
+                def main():
+                    second_module.do_something()
+
+                main()
+
+            second_module.py
+                def do_something():
+                    print('Test!')
+
+                # I want to test do_something, so I'm going to call it below.
+                do_something()
+
+* So what happened? Well, when Developer 'A' called 'import second_module', the do_something function ran **before** the main function because it is in the global execution scope. Then, main is properly called, calling do_something again. The way this should have been avoided, would have been for Developer 'B' to enclose their test of do_something in the if \__name__ == '\__main__' block of code. This code tests to see what context the module is being called from. If it is being imported from another module, it is NOT the \__main\__ context, and so the code in if \__name__ == '\__main__' will not be executed.
+
 * site-packages
 * pythonpath.pth
 
