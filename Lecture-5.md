@@ -38,7 +38,29 @@
 * So what happened? Well, when Developer 'A' called 'import second_module', the do_something function ran **before** the main function because it is in the global execution scope. Then, main is properly called, calling do_something again. The way this should have been avoided, would have been for Developer 'B' to enclose their test of do_something in the if \__name__ == '\__main__' block of code. This code tests to see what context the module is being called from. If it is being imported from another module, it is NOT the \__main\__ context, and so the code in if \__name__ == '\__main__' will not be executed.
 
 * site-packages
+
+    * This is where all your externally installed modules get put, specifically, when you install them using pip. 
+
 * pythonpath.pth
+
+    * As you develop your Python project(s), you may start to develop a complex folder structure. For example:
+
+            PackageA
+                module1.py
+            PackageB
+                module2.py
+            MainPackage
+                main.py
+
+    * The problem occurs when you try to import module1 or module2 from main.py. To enable this, you can do one of three things: 
+        * Place a pythonpath.pth file in your site-packages directory. It is simply a file that tells the Python interpreter where to look for files. It might look like the following:
+                
+                /Users/czacny/Development/mm.repo/Apollo/operational/python/
+                /Users/czacny/Development/mm.repo/Apollo/operational/python/monitoring/graphite_data_collectors
+                /Users/czacny/Development/mm.repo/Apollo/operational/python/common/
+
+        * Modify your PYTHONPATH environment variable to point to the necessary package directories that contain the modules you need
+        * Develop a setup script for your module, host it on PyPi (internal or external) and install it using pip.
 
 ## Python Module of the Week - mechanize and beautifulsoup
 
