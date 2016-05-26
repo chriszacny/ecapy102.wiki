@@ -77,6 +77,7 @@
     * Remember to use a virtualenv for third party modules
 
             pip install openpyxl
+    * Demo
 
 * JSON I/O
     * Demo
