@@ -1,4 +1,4 @@
-## Last Week Review
+## Last Week Extra Concepts / Review
 
 * Lambda expressions
 
@@ -62,20 +62,10 @@
         * Modify your PYTHONPATH environment variable to point to the necessary package directories that contain the modules you need
         * Develop a setup script for your module, host it on PyPi (internal or external) and install it using pip.
 
-## Python Module(s) of the Week - mechanize and beautifulsoup
+## Topic of the Week - Input, Output, using Python as an ETL Tool
 
-*temp
+* temp
 
-## File I/O
+## Python Module(s) of the Week - Browser Automation with mechanize and beautifulsoup
 
-*temp
-
-
-## Database I/O
-
-*temp
-
-
-## Command Line Arguments
-
-*temp
+* temp
