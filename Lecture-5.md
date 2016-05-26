@@ -84,9 +84,11 @@
     * Demo
 
 * Database I/O - SQL Server
-    * Demo
-* End-End Example - XLS File -> SQL Server
-    * Demo
+
+    * This example is only supported on Windows...
+
+            pip install openpyxl
+    * Demo on Windows VM
 
 ## Python Module(s) of the Week - Browser Automation with mechanize and beautifulsoup
 
