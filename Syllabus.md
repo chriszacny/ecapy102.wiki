@@ -40,10 +40,7 @@
 * Best practices
 
 ## Week 5
-**Input and Output**
-* File I/O
-* Database I/O
-* Command Line Arguments
+**Input, Output, using Python as an ETL Tool**
 
 ## Week x
 **Introdution to Classes and Object Oriented Programming**
@@ -60,6 +57,7 @@
 * filter(), map(), zip()
 * Functional programming and lambda expressions
 * PEP8
+* Command Line Arguments
 
 ## Week x
 **Building a Python Interface for a RESTful API**
