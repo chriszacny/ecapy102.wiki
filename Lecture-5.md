@@ -1,4 +1,4 @@
-## Last Week Extra Concepts / Review
+## Last Week Extra Concepts and Review
 
 * Lambda expressions
 
