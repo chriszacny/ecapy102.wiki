@@ -86,6 +86,7 @@
 * Database I/O - SQL Server
 
     * This example is only supported on Windows...
+    * http://www.pymssql.org/en/latest/
 
             pip install openpyxl
     * Demo on Windows VM
