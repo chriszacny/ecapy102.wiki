@@ -18,6 +18,7 @@
 * How to deploy Virtualenvs to production?
     * In theory, re-create the virtualenv in production, with a requirements.txt file. Then pip install -r requirements.txt. If internet access is not possible, stand up a local PyPi server so pip can install from that repo (vs the standard internet based instance) 
     * If you'd rather distribute the entire interpreter, the other technology to consider would be Docker.
+        * https://docs.docker.com/engine/userguide/containers/dockerizing/
 * Revisiting if \__name__ == '\__main__'
     * This block of code is used to define an entry point into your program, but it primarily helps with the following situation. Using the code below, Developer 'A' is working on hello.py, and needs a module from Developer 'B', second_module.py. Developer 'B' develops second_module.py and passes it off to Developer 'A' to use. Developer 'A' does not inspect the code and happily attempts to import it in their hello.py module. Notice I am __not__ using the if \__name__ == '\__main__' code below. Try running 'python3 hello.py' and see what happens.
 
