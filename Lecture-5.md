@@ -1,3 +1,5 @@
+## Overview and Logistical Notes
+
 ## Last Week Extra Concepts and Review
 
 * Lambda expressions
