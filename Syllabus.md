@@ -58,11 +58,5 @@
 * Functional programming and lambda expressions
 * PEP8
 * Command Line Arguments
-
-## Week x
-**Building a Python Interface for a RESTful API**
-* Class project
-
-## Week x
-**Wrapup and Review**
-* Concepts Review
+* sqlalchemy
+* numpy and matplotlib
