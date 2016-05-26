@@ -104,7 +104,7 @@
         
         temp
 
-* If you are interested in this stuff, definitely take a look at:
+* If you are interested in web scraping and browser automation, definitely take a look at:
 
     * http://scrapy.org/
     * Look into the details of requests: http://docs.python-requests.org/en/master/
