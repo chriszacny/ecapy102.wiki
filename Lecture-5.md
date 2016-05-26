@@ -62,7 +62,7 @@
         * Modify your PYTHONPATH environment variable to point to the necessary package directories that contain the modules you need
         * Develop a setup script for your module, host it on PyPi (internal or external) and install it using pip.
 
-## Topic of the Week - Input, Output, using Python as an ETL Tool
+## Topic of the Week - Input, Output, using Python as an ETL (Extract, Transform and Load) Tool
 
 * temp
 
