@@ -68,17 +68,25 @@
     * Demo
     * with keyword
 * CSV I/O
+    * Demo
     * DictReader and DictWriter
     * casefold
 * XLSX (Excel 2007+) I/O
+
     * http://openpyxl.readthedocs.io/en/default/
     * Remember to use a virtualenv for third party modules
 
             pip install openpyxl
+    * Demo
+        * There is something wrong with line 7 of the output file.
+    * Dealing with Unicode Files and Special Encodings
+
 * JSON I/O
+    * Demo
 * Database I/O - SQL Server
+    * Demo
 * End-End Example - XLS File -> SQL Server
-* Dealing with Unicode Files and Special Encodings
+    * Demo
 
 ## Python Module(s) of the Week - Browser Automation with mechanize and beautifulsoup
 
