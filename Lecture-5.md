@@ -68,7 +68,8 @@
     * Demo
     * with keyword
 * CSV I/O
-    * 
+    * DictReader and DictWriter
+    * casefold
 * JSON I/O
 * XLS (Excel) I/O
 * Database I/O
