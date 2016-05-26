@@ -77,9 +77,6 @@
     * Remember to use a virtualenv for third party modules
 
             pip install openpyxl
-    * Demo
-        * There is something wrong with line 7 of the output file.
-    * Dealing with Unicode Files and Special Encodings
 
 * JSON I/O
     * Demo
