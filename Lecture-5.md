@@ -62,7 +62,7 @@
         * Modify your PYTHONPATH environment variable to point to the necessary package directories that contain the modules you need
         * Develop a setup script for your module, host it on PyPi (internal or external) and install it using pip.
 
-## Python Module of the Week - mechanize and beautifulsoup
+## Python Module(s) of the Week - mechanize and beautifulsoup
 
 *temp
 
