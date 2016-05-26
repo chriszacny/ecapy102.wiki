@@ -64,7 +64,7 @@
 
 ## Topic of the Week - Input, Output, using Python as an ETL (Extract, Transform and Load) Tool
 
-* Basic I/O
+* Basic File I/O
 * CSV I/O
 * JSON I/O
 * Dealing with Unicode Files and Special Encodings
