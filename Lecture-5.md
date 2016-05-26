@@ -66,14 +66,6 @@
 
 *temp
 
-## Introduction to Python classes
-
-*temp
-
-## The with keyword
-
-*temp
-
 ## File I/O
 
 *temp
