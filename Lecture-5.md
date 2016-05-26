@@ -80,7 +80,9 @@
     * Demo
 
 * JSON I/O
+    * Use the json module and associated function 
     * Demo
+
 * Database I/O - SQL Server
     * Demo
 * End-End Example - XLS File -> SQL Server
