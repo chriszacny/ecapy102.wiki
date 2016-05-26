@@ -67,6 +67,7 @@
 * Basic I/O
 * CSV I/O
 * JSON I/O
+* Dealing with Unicode Files and Special Encodings
 * Database I/O
 * End-End Example
 
