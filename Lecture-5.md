@@ -103,9 +103,8 @@
 * As of this writing, mechanize only appears to be supported on Python 2
     * http://stackoverflow.com/questions/31774756/installing-mechanize-for-python-3-4
 
-* Use mechanize to fill out web forms (such as login pages) and beautiful soup to parse the resultant DOM
-        
-        temp
+* Use mechanize to fill out web forms (such as login pages) and beautiful soup to parse the resultant DOM        
+* Demo
 
 * If you are interested in web scraping and browser automation, definitely take a look at:
 
