@@ -70,9 +70,13 @@
 * CSV I/O
     * DictReader and DictWriter
     * casefold
+* XLSX (Excel 2007+) I/O
+    * http://openpyxl.readthedocs.io/en/default/
+    * Remember to use a virtualenv for third party modules
+
+            pip install openpyxl
 * JSON I/O
-* XLS (Excel) I/O
-* Database I/O
+* Database I/O - SQL Server
 * End-End Example - XLS File -> SQL Server
 * Dealing with Unicode Files and Special Encodings
 
