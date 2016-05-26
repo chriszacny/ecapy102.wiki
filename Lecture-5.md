@@ -64,7 +64,11 @@
 
 ## Topic of the Week - Input, Output, using Python as an ETL (Extract, Transform and Load) Tool
 
-* temp
+* Basic I/O
+* CSV I/O
+* JSON I/O
+* Database I/O
+* End-End Example
 
 ## Python Module(s) of the Week - Browser Automation with mechanize and beautifulsoup
 
