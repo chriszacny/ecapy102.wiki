@@ -65,11 +65,15 @@
 ## Topic of the Week - Input, Output, using Python as an ETL (Extract, Transform and Load) Tool
 
 * Basic File I/O
+    * Demo
+    * with keyword
 * CSV I/O
+    * 
 * JSON I/O
-* Dealing with Unicode Files and Special Encodings
+* XLS (Excel) I/O
 * Database I/O
-* End-End Example
+* End-End Example - XLS File -> SQL Server
+* Dealing with Unicode Files and Special Encodings
 
 ## Python Module(s) of the Week - Browser Automation with mechanize and beautifulsoup
 
