@@ -97,4 +97,17 @@
 
 ## Python Module(s) of the Week - Browser Automation with mechanize and beautifulsoup
 
-* temp
+* As of this writing, mechanize only appears to be supported on Python 2
+    * http://stackoverflow.com/questions/31774756/installing-mechanize-for-python-3-4
+
+* Use mechanize to fill out web forms (such as login pages) and beautiful soup to parse the resultant DOM
+        
+        temp
+
+* If you are interested in this stuff, definitely take a look at:
+
+    * http://scrapy.org/
+    * Look into the details of requests: http://docs.python-requests.org/en/master/
+    * JavaScript browser automation tools. Even though this is a Python course, for dealing with complicated pages with a lot of JavaScript, you'll definitely want to look there since these libraries have better native support for dealing with client side code.
+        * http://phantomjs.org/
+        * http://casperjs.org/ 
