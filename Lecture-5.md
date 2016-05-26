@@ -114,3 +114,10 @@
     * JavaScript browser automation tools. Even though this is a Python course, for dealing with complicated pages with a lot of JavaScript, you'll definitely want to look there since these libraries have better native support for dealing with client side code.
         * http://phantomjs.org/
         * http://casperjs.org/ 
+
+## Homework
+
+* Think of some websites that contain data files, or even just sites with data themselves that might be useful to automatically download and analyze every so often. Try to set up a simple script that goes to the site, gets that data, and saves it locally to your hard disk.
+    * Examples:
+        * https://kingcountyparks.org/
+        * http://www.wsdot.wa.gov/
