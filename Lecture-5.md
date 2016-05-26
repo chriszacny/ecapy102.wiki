@@ -86,9 +86,13 @@
 * Database I/O - SQL Server
 
     * This example is only supported on Windows...
+        * Linux and OSX are supported, but I haven't had a chance to configure them appropriately.
+
     * http://www.pymssql.org/en/latest/
 
             pip install openpyxl
+
+        * On Windows, you need to go through three specific steps to get it loaded after you pip install it: http://pymssql.org/en/v2.1.2/freetds.html#windows
     * Demo on Windows VM
 
 ## Python Module(s) of the Week - Browser Automation with mechanize and beautifulsoup
