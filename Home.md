@@ -9,7 +9,7 @@
     * [Lecture 3](https://github.com/chriszacny/ecapy102/wiki/Lecture-3)
     * [Lecture 4](https://github.com/chriszacny/ecapy102/wiki/Lecture-4)
     * [Lecture 5](https://github.com/chriszacny/ecapy102/wiki/Lecture-5)
-
+    * [Lecture 6](https://github.com/chriszacny/ecapy102/wiki/Lecture-6)
 * Resources
     
     * [Python 3.5 Tutorial](https://docs.python.org/3/tutorial/index.html)
