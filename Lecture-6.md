@@ -120,15 +120,18 @@
 
 ## Class Coding Time Exercise
 
-    * Create a Python module that will call the Expedia API mentioned in lecture 'x' and encapsulate the returned JSON into a 'Hotel' class. Instantiate object references for the new class and add them to a list. Finally, iterate over the list and print the hotel name and city to the screen, on its own line as such:
+* Create a Python module that will call the Expedia API mentioned in lecture 'x' and encapsulate the returned JSON into a 'Hotel' class. Instantiate object references for the new class and add them to a list. Finally, iterate over the list and print the hotel name and city to the screen, on its own line as such:
 
             Red Lion Inn, Seattle
             The Hilton, Bellevue
             etc.
 
-* Homework
+## Homework
 
+* If you are interested in getting more into OOO, do this:
     * Consider the giant if statement mentioned above. What if another requirement came along to display something else about a Person based on a user's locale based on some additional data, such as age. This would require in another giant if statement. How might you solve the multiple giant "if statement" problem in Person?
-        * Hint: Here are some potential approaches. One invovles subclassing, and another, composition. We've briefly touched on composition before. Take a look at:
-            *
-            *
+        * Hint: Here are some potential approaches. One involves [subclassing or inheritance](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)), and another, [object composition](https://en.wikipedia.org/wiki/Object_composition). We've briefly touched on composition before. Take a look at:
+
+            * temp
+            * temp
+    * Don't be afraid to reach out to me for office hours help on this one if you haven't seen composition or inheritance. They are not trivial topics and can take years to master.
