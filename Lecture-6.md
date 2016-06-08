@@ -134,4 +134,6 @@
 * If you are interested in getting more into OOO, do this:
     * Consider the giant if statement mentioned above. What if another requirement came along to display something else about a Person based on a user's locale based on some additional data, such as age. This would require in another giant if statement. How might you solve the multiple giant "if statement" problem in Person?
         * Hint: Here are some potential approaches. One involves [subclassing or inheritance](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)), and another, [object composition](https://en.wikipedia.org/wiki/Object_composition). We've briefly touched on composition before. Take a look at:
+
+            * https://github.com/chriszacny/ecapy102/blob/master/design_patterns/strategy_example.py
     * Don't be afraid to reach out to me for office hours help on this one if you haven't seen composition or inheritance. They are not trivial topics and can take years to master.
