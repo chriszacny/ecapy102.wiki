@@ -54,7 +54,52 @@ for person_record in people:
     properly_formatted_people_domain_objects.append(a_person_domain_object)
 return properly_formatted_people_domain_objects
 
-What if we try to print a person object?
+What if we try to print a person object? You'll get something like:
+
+<__main__.Person object at 0x10feaba90>
+
+That's not very helpful. Python has some special methods that you can "override" to tell it how to display a person. They are __str__ and __repr__.
+__str__ is intended to be a readable interpretation of the object; something the user could read and understand.
+__repr__ is more intended to be a comprehensive view of the object state, and can sometimes then be useful to override to provide additional context.
+I'd recommend at least implementing __repr__, (__str__ will call __repr__ and vice versa if not overridden) and if you need a nicely formatted __str__, just override that.
+That said, here's how to use __str__ and __repr__. Notice I'm using the str() and repr() methods below:
+
+class Person(object):
+    def __init__(self, name):
+        self.name = name
+
+    def __repr__(self):
+        return self.name
+
+    def __str__(self):
+        return '{} test!'.format(self.name)
+
+
+def main():
+    a = Person('chris')
+    print(repr(a))
+    print(str(a))
+
+
+if __name__ == '__main__':
+    main()
+
+For our Person, adding print ability would ultimately look like:
+
+class Person(object):
+    def __init__(self, firstname, lastname):
+        self.firstname = firstname
+        self.lastname = lastname
+        self.displayname = self.calculate_display_name()
+
+    def calculate_display_name(self):
+        if currentuser.locale = "EN-US":
+            return '{} {}'.format(self.firstname, self.lastname])
+        elif currentuser.locale = "EN-GB":
+            return '{}, {}'.format(self.firstname, self.lastname])
+
+    def __repr__(self):
+        return self.displayname
 
 * Functions vs methods
     * Regular non-method functions do not exist as callable entities on object instances  
