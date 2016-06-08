@@ -106,6 +106,9 @@
             def __repr__(self):
                 return self.displayname
 
+* Do I have to use classes in my coding?
+
+    * While they can be useful in code organization, for the most part, no. In fact, classes can be much more CPU and memory intensive than functional programming. But you will undoubtedly need to call methods on classes of modules that you use, and may need to construct objects. 
 * Functions vs methods
     * Regular non-method functions do not exist as callable entities on object instances  
     * Methods are a special type of function that exist as callable entities associated with an object instance. (With the exception of static methods, in which they are callable entities on a class definition)
@@ -118,9 +121,9 @@
 
             class ASDF
 
-## Class Coding Time Exercise
+## Class Coding Time Practice Exercise
 
-* Create a Python module that will call the Expedia API mentioned in the lecture 4 and encapsulate the returned JSON into a 'Hotel' class. Instantiate object references for the new class and add them to a list. Finally, iterate over the list and print the hotel name and city to the screen, on its own line as such:
+* Create a Python module that will call the Expedia Hotels API mentioned in the lecture 4 and encapsulate the returned JSON into a 'Hotel' class. Instantiate object references for the new class and add them to a list. Finally, iterate over the list and print the hotel name and city to the screen, on its own line as such:
 
             Red Lion Inn, Seattle
             The Hilton, Bellevue
@@ -131,7 +134,4 @@
 * If you are interested in getting more into OOO, do this:
     * Consider the giant if statement mentioned above. What if another requirement came along to display something else about a Person based on a user's locale based on some additional data, such as age. This would require in another giant if statement. How might you solve the multiple giant "if statement" problem in Person?
         * Hint: Here are some potential approaches. One involves [subclassing or inheritance](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)), and another, [object composition](https://en.wikipedia.org/wiki/Object_composition). We've briefly touched on composition before. Take a look at:
-
-            * temp
-            * temp
     * Don't be afraid to reach out to me for office hours help on this one if you haven't seen composition or inheritance. They are not trivial topics and can take years to master.
