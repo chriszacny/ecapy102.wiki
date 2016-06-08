@@ -1,4 +1,4 @@
-## Topic of the Week - Python Classes
+## Topic of the Week - Python Classes - Basic Introduction
 
 * Review of program structures as we currently know them
 
