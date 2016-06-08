@@ -120,7 +120,7 @@
 
 ## Class Coding Time Exercise
 
-* Create a Python module that will call the Expedia API mentioned in lecture 'x' and encapsulate the returned JSON into a 'Hotel' class. Instantiate object references for the new class and add them to a list. Finally, iterate over the list and print the hotel name and city to the screen, on its own line as such:
+* Create a Python module that will call the Expedia API mentioned in the lecture 4 and encapsulate the returned JSON into a 'Hotel' class. Instantiate object references for the new class and add them to a list. Finally, iterate over the list and print the hotel name and city to the screen, on its own line as such:
 
             Red Lion Inn, Seattle
             The Hilton, Bellevue
