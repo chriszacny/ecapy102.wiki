@@ -129,6 +129,8 @@
             The Hilton, Bellevue
             etc.
 
+* Make sure to print them by simply doing something like - print(hotel_item)
+
 ## Homework
 
 * If you are interested in getting more into OOO, do this:
