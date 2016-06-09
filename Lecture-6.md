@@ -121,9 +121,9 @@
 
             class ASDF
 
-## Class Coding Time Practice Exercise
+## Class Coding Time Practice Exercise / Homework
 
-* Create a Python module that will call the Expedia Hotels API mentioned in the lecture 4 and encapsulate the returned JSON into a 'Hotel' class. Instantiate object references for the new class and add them to a list. Finally, iterate over the list and print the hotel name and city to the screen, on its own line as such:
+* Create a Python module that will call the [Expedia Hotel-Search API](http://hackathon.expedia.com/node/1911) mentioned in the lecture 4 and encapsulate the returned JSON into a 'Hotel' class. Instantiate object references for the new class and add them to a list. Finally, iterate over the list and print the hotel name and city to the screen, on its own line as such:
 
             Red Lion Inn, Seattle
             The Hilton, Bellevue
@@ -131,7 +131,7 @@
 
 * Make sure to print them by simply doing something like - print(hotel_item)
 
-## Homework
+## Advanced Homework
 
 * If you are interested in getting more into OOO, do this:
     * Consider the giant if statement mentioned above. What if another requirement came along to display something else about a Person based on a user's locale based on some additional data, such as age. This would require in another giant if statement. How might you solve the multiple giant "if statement" problem in Person?
