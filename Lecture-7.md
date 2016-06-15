@@ -72,5 +72,14 @@
 * Some other notes:
     
     * If you only pass in a single array, such as we did above, matplotlib assumes it is a sequence of y values and generates the x values for you. The x vector is based on the range() function, which starts at 0 and increments by 1. Hence we see the x-coordinates as in the image.
-    * The list that is passed in above is converted to a numpy array before displaying. We'll talk about numpy in a bit.
-    *
+    * The list that is passed in above is converted to a numpy array before displaying. We'll talk about numpy now.
+
+### Basic numpy
+
+* Consider the scenario: you want to import data from data file into a 2-D data structure using Python. Let's consider the file represents a diagonal line as such:
+
+        001
+        010
+        100
+
+* Using native Python (no numpy, or other modules) how would you do this? The likely answer is that it would look like a list of lists. Pretty nasty. There must be a better way!
