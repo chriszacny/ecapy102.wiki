@@ -50,6 +50,8 @@
 
 ### Basic matplotlib
 
+* Before we begin - this tutorial is based on: http://matplotlib.org/users/pyplot_tutorial.html. Read that guide for more in-depth information!
+
 * Now that you have matplotlib installed, let's get it to display something. In your command line terminal, double-check that your environment is activated; you should see some parentheses around the environment name, then your prompt. For example, mine looks like:
 
         ((sciencetest)) ✔ czacny 2016.06.15::15:09:01 ~ >
@@ -64,3 +66,11 @@
         plt.plot([1,2,3,4])
         plt.ylabel('some numbers')
         plt.show()
+
+* You should see a basic graph based on the coordinates you entered above. 
+
+* Some other notes:
+    
+    * If you only pass in a single array, such as we did above, matplotlib assumes it is a sequence of y values and generates the x values for you. The x vector is based on the range() function, which starts at 0 and increments by 1. Hence we see the x-coordinates as in the image.
+    * The list that is passed in above is converted to a numpy array before displaying. We'll talk about numpy in a bit.
+    *
