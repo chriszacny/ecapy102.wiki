@@ -8,14 +8,59 @@
 ### Overview
 
 * This week will be a little different in that we will be spending most of our time coding and working with scientific Python modules; namely, matplotlib and numpy
+
+    * matplotlib is a very useful graphical plotting library that can be used to display all sorts of mathematical / scientific graphs, charts, data, etc.
+    * numpy adds some core mathematical functions to Python, but more importantly, adds the concept of an "array", or "matrix" to Python. Also, it is built in C, so it is very fast, similar to native Python functions.
+
 * There is some weirdness here though. The scientific community supports a few specialized distributions of Python aimed specifically at scientific computing. These distros (similar to Linux distros) have package managers and environment managers associated with them, similar to virtualenv and pip.
-* Today, we'll be installing the Anaconda distribution.
+
+    * Note that you CAN install matplotlib and numpy into your virtualenvs, but I have not tried it lately. The last time I did, it errored out on me due to missing graphics libraries. For the purpose of today's tutorial, I'd suggest you stick with the package manager approach below.
+* Today, we'll be installing the Anaconda distribution. As mentioned, Anaconda manages its own special set of Scientific Python environments. We will then create some sample plots in matplotlib and make sure those display. Finally, we'll take a look at some common things one might want to do with numpy. If we have time, we will look at the homework exercise, which uses numpy to convert an image to ASCII art!
 
 ### Installation
+
+* Make sure you have roughly 2 GB of hard disk space free for this.
 
 * https://www.continuum.io/downloads
 
     * Pick the appropriate version to install depending on if you are on a Mac or Windows.
 
 * Once downloaded, double-click the package to install it
-* 
+
+    * I installed mine to /Users/czacny/Anaconda
+* Once installed, open up a command prompt and run:
+        
+        conda --version
+
+* Assuming that doesn't return an error, run:
+
+        conda update conda
+
+* Once that updates and completes, create a new "environment". Here is how I did mine:
+
+        conda create --name sciencetest python=3
+
+* Now to activate it, run:
+
+        source activate sciencetest
+
+* Finally, let's install matplotlib into your newly created environment:
+
+        conda install matplotlib
+
+### Basic matplotlib
+
+* Now that you have matplotlib installed, let's get it to display something. In your command line terminal, double-check that your environment is activated; you should see some parentheses around the environment name, then your prompt. For example, mine looks like:
+
+        ((sciencetest)) ✔ czacny 2016.06.15::15:09:01 ~ >
+
+* Start up your new python interpreter by just doing:
+
+        python
+
+* Now, enter this code (note that the initial import of matplotlib will take 2-3 minutes; maybe more depending on your machine):
+
+        import matplotlib.pyplot as plt
+        plt.plot([1,2,3,4])
+        plt.ylabel('some numbers')
+        plt.show()
