@@ -162,3 +162,15 @@ Finally, we solve:
 solution = numpy.linalg.solve(coeffcient_matrix, dependent_variable_values)
 print(solution)
 array([ 2.,  3.])
+
+## Workshop / Homework
+
+* Now that you have an overview of some scientific modules, let's use one of them, numpy, to do something fun. Let's take an image and convert it to ASCII art. Go to <proj_location> and download the example code there. Use it as such:
+
+ascii_art_generator.py --image c:\my_image.jpg
+
+Run some experiments with this code. In particular,
+
+a
+b
+c
