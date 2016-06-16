@@ -91,4 +91,47 @@
          [0 1 0]
          [1 0 0]]
 
-* 
+* There are some other cool things you can do with numpy too:
+
+    * From a math perspective, you have all standard Matrix properties (addition, multiplication, transposition, etc)
+
+            Create a 3x4 random number array:
+            >>> my_array = numpy.random.random((3,4))
+            >>> print(my_array)
+            [[ 0.87327929  0.13214761  0.01279494  0.03702605]
+             [ 0.35289392  0.36343889  0.31321508  0.65041862]
+             [ 0.61495273  0.94739739  0.00456407  0.24221712]]
+
+            Hmm. Let's make those numbers whole numbers.
+
+            my_array = numpy.floor(numpy.random.random((3,4)))
+
+>>> print(my_array)
+[[ 0.  0.  0.  0.]
+ [ 0.  0.  0.  0.]
+ [ 0.  0.  0.  0.]]
+
+floor() rounded down to zero. What we need is to multiply the matrix by a constant before we call floor to get some larger values to work with.
+
+>>> my_array = numpy.floor(10*numpy.random.random((3,4)))
+>>> print(my_array)
+[[ 3.  0.  2.  9.]
+ [ 1.  3.  1.  4.]
+ [ 0.  5.  5.  0.]]
+
+Cool! Let's do some matrix addition:
+
+>>> my_array2 = numpy.floor(10*numpy.random.random((3,4)))
+>>> my_array + my_array2
+array([[  9.,   4.,  11.,  18.],
+       [  8.,   3.,   2.,   8.],
+       [  3.,   6.,   9.,   6.]])
+
+Finally, let's use numpy to solve systems of linear equations (Linear Algebra concept).
+
+3x + y = 9 
+and 
+x + 2y = 8
+
+First, before we solve this, let's use matplotlib to visualize the solution first.
+
