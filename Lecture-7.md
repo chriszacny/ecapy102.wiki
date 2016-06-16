@@ -82,4 +82,13 @@
         010
         100
 
-* Using native Python (no numpy, or other modules) how would you do this? The likely answer is that it would look like a list of lists. Pretty nasty. There must be a better way!
+* Using native Python (no numpy, or other modules) how would you do this? The likely answer is that it would look like a list of lists. If you attempt to print it though, the representation is all on one line. Pretty nasty. There must be a better way!
+
+        >>> import numpy
+        >>> my_array = numpy.array([(0,0,1), (0,1,0), (1,0,0)])
+        >>> print(my_array)
+        [[0 0 1]
+         [0 1 0]
+         [1 0 0]]
+
+* 
