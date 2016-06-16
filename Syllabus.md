@@ -42,12 +42,18 @@
 ## Week 5
 **Input, Output, using Python as an ETL Tool**
 
-## Week x
+## Week 6
 **Introdution to Classes and Object Oriented Programming**
 * Classes
 * Inheritance
 * Layering your Python application using classes, functions, modules and packages
 * Pickling
+
+## Week 7
+**Scientific Python and Computing**
+* Anaconda
+* matplotlib
+* numpy
 
 ## Week x
 **Intermediate Python Concepts**
