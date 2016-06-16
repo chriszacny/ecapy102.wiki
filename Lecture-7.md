@@ -167,12 +167,20 @@
 
 ## Workshop / Homework
 
-* Now that you have an overview of some scientific modules, let's use one of them, numpy, to do something fun. Let's take an image and convert it to ASCII art. Go to <proj_location> and download the example code there. Use it as such:
+* Now that you have an overview of some scientific modules, let's use one of them, numpy, to do something fun. Let's take an image and convert it to ASCII art. 
 
-ascii_art_generator.py --image c:\my_image.jpg
+### Setup
 
-Run some experiments with this code. In particular,
+* Take your conda environment, activate it as above if you haven't already, and install [Pillow](https://pypi.python.org/pypi/Pillow). Pillow is a fork of the [Python Imaging Library](http://www.pythonware.com/products/pil/). It will allow you to read in various image formats (jpg, png, etc) and read / manipulate their data.
 
-a
-b
-c
+        conda install pillow
+
+* Go to https://github.com/chriszacny/pp/blob/master/ascii/ascii.py and download that file to somewhere on your machine. Use it as such:
+
+    * python ascii.py --file data/robot.jpg --cols 100
+
+## References
+
+Venkitachalam, Mahesh (2015-10-28). Python Playground: Geeky Projects for the Curious Programmer (p. 98). No Starch Press. Kindle Edition. 
+
+* The above ascii art project was used from this book. Pick up the Kindle version for some other fun projects! 
