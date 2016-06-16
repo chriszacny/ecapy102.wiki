@@ -102,66 +102,68 @@
              [ 0.35289392  0.36343889  0.31321508  0.65041862]
              [ 0.61495273  0.94739739  0.00456407  0.24221712]]
 
-            Hmm. Let's make those numbers whole numbers.
+    * Hmm. Let's make those numbers whole numbers.
 
             my_array = numpy.floor(numpy.random.random((3,4)))
 
->>> print(my_array)
-[[ 0.  0.  0.  0.]
- [ 0.  0.  0.  0.]
- [ 0.  0.  0.  0.]]
+            >>> print(my_array)
+            [[ 0.  0.  0.  0.]
+             [ 0.  0.  0.  0.]
+             [ 0.  0.  0.  0.]]
 
-floor() rounded down to zero. What we need is to multiply the matrix by a constant before we call floor to get some larger values to work with.
+    * floor() rounded down to zero. What we need is to multiply the matrix by a constant before we call floor to get some larger values to work with.
 
->>> my_array = numpy.floor(10*numpy.random.random((3,4)))
->>> print(my_array)
-[[ 3.  0.  2.  9.]
- [ 1.  3.  1.  4.]
- [ 0.  5.  5.  0.]]
+            >>> my_array = numpy.floor(10*numpy.random.random((3,4)))
+            >>> print(my_array)
+            [[ 3.  0.  2.  9.]
+             [ 1.  3.  1.  4.]
+             [ 0.  5.  5.  0.]]
 
-Cool! Let's do some matrix addition:
+    * Cool! Let's do some matrix addition:
 
->>> my_array2 = numpy.floor(10*numpy.random.random((3,4)))
->>> my_array + my_array2
-array([[  9.,   4.,  11.,  18.],
-       [  8.,   3.,   2.,   8.],
-       [  3.,   6.,   9.,   6.]])
+            >>> my_array2 = numpy.floor(10*numpy.random.random((3,4)))
+            >>> my_array + my_array2
+            array([[  9.,   4.,  11.,  18.],
+                   [  8.,   3.,   2.,   8.],
+                   [  3.,   6.,   9.,   6.]])
 
-Finally, let's use numpy to solve systems of linear equations (Linear Algebra concept).
+    * Finally, let's use numpy to solve systems of linear equations (Linear Algebra concept).
 
-3x + y = 9 
-and 
-x + 2y = 8
+            3x + y = 9 
+            and 
+            x + 2y = 8
 
-First, remember that any solution to the above equations is some 2d point that satisfies the equation.
+    * First, remember that any solution to the above equations is some 2d point that satisfies the equation.
 
-3x + y = 9
+            3x + y = 9
 
-Some solutions might be: (0,9), (1, 6), (2, 3), etc.
+            Some solutions might be: (0,9), (1, 6), (2, 3), etc.
 
-x + 2y = 8
+            x + 2y = 8
 
-Some solutions might be: (0, 4), (2, 3), (4, 4), etc.
+            Some solutions might be: (0, 4), (2, 3), (4, 4), etc.
 
-Recognize that a common solution for those two equations is: (2, 3).
+    * By plugging in the above values, we can see that a common solution for those two equations is: (2, 3).
 
-We can use numpy to calculate that for us. There is a numpy.linalg.solve() function.
+    * We can use numpy to calculate that (2, 3) for us. There is a numpy.linalg.solve() function.
 
-That said, per solve() we still need to calculate the coefficient matrix for the above entities. Per https://en.wikipedia.org/wiki/Coefficient_matrix, that would be something like this:
+    * To use solve() we need to calculate a coefficient matrix from the two equations. Per https://en.wikipedia.org/wiki/Coefficient_matrix, that would be something like this:
 
-3 * x0 + x1 = 9 and x0 + 2 * x1 = 8
+            3 * x0 + x1 = 9 
+            and 
+            x0 + 2 * x1 = 8
 
-coeffcient_matrix = numpy.array([[3,1], [1,2]])
+            coeffcient_matrix = numpy.array([[3,1], [1,2]])
 
-Then, we need the dependent variable values:
+    * Then, we need the dependent variable values:
 
-dependent_variable_values = np.array([9,8])
+            dependent_variable_values = np.array([9,8])
 
-Finally, we solve:
+    * Finally, we solve:
 
-solution = numpy.linalg.solve(coeffcient_matrix, dependent_variable_values)
-print(solution)
-array([ 2.,  3.])
+            solution = numpy.linalg.solve(coeffcient_matrix, dependent_variable_values)
+            print(solution)
+            array([ 2.,  3.])
 
 ## Workshop / Homework
 
