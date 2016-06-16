@@ -157,7 +157,7 @@
 
     * Then, we need the dependent variable values:
 
-            dependent_variable_values = np.array([9,8])
+            dependent_variable_values = numpy.array([9,8])
 
     * Finally, we solve:
 
