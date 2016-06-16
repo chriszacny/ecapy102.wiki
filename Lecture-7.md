@@ -199,10 +199,12 @@
 
 ### Experiments
 
-* temp
+* "Run the program with the command line option --scale 1.0. How does the resulting image look? Experiment with different values for scale. Copy the output to a text editor and try setting the text to different (fixed-width) fonts to see how doing so affects the appearance of the final image." 
+
+* "Add the command line option --invert to the program to invert the ASCII art input values so that black appears white, and vice versa. (Hint: try subtracting the tile brightness value from 255 during lookup.)"
 
 ## References
 
-Venkitachalam, Mahesh (2015-10-28). Python Playground: Geeky Projects for the Curious Programmer (p. 98). No Starch Press. Kindle Edition. 
+Venkitachalam, Mahesh (2015-10-28). Python Playground: Geeky Projects for the Curious Programmer (p. 98, 100). No Starch Press. Kindle Edition. 
 
 * The above ascii art project was used from this book. Pick up the Kindle version for some other fun projects! 
