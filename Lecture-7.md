@@ -133,5 +133,32 @@ Finally, let's use numpy to solve systems of linear equations (Linear Algebra co
 and 
 x + 2y = 8
 
-First, before we solve this, let's use matplotlib to visualize the solution first.
+First, remember that any solution to the above equations is some 2d point that satisfies the equation.
 
+3x + y = 9
+
+Some solutions might be: (0,9), (1, 6), (2, 3), etc.
+
+x + 2y = 8
+
+Some solutions might be: (0, 4), (2, 3), (4, 4), etc.
+
+Recognize that a common solution for those two equations is: (2, 3).
+
+We can use numpy to calculate that for us. There is a numpy.linalg.solve() function.
+
+That said, per solve() we still need to calculate the coefficient matrix for the above entities. Per https://en.wikipedia.org/wiki/Coefficient_matrix, that would be something like this:
+
+3 * x0 + x1 = 9 and x0 + 2 * x1 = 8
+
+coeffcient_matrix = numpy.array([[3,1], [1,2]])
+
+Then, we need the dependent variable values:
+
+dependent_variable_values = np.array([9,8])
+
+Finally, we solve:
+
+solution = numpy.linalg.solve(coeffcient_matrix, dependent_variable_values)
+print(solution)
+array([ 2.,  3.])
