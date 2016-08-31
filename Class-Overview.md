@@ -33,7 +33,7 @@ So, why are you ultimately here? That is, honestly a question you'll need to ans
 
 My primary goal is to attempt to work through the basic online Python 3.5 tutorial, specifically focusing on Python programming best practices, or, writing "Pythonic" code. In this way, you will come out with a tool that you understand and can use to do all sorts of interesting things, in an elegant, readable, professional style!
 
-Secondarily, I want you to write a lot of code. I'll be presenting some homework problems for you to work on, and while of course they aren't required, I'd really recommend you do them. You may have heard it over and over again, but practice makes perfect. And, once you practice for a solid eight weeks, it will be really easy to pick back up, even if you drop it for awhile.
+Secondarily, I want you to write a lot of code. To accomplish this, we will be coding in class on paper and on our computers. Additionally, I'll be presenting some homework problems for you to work on, and while of course they aren't required, I'd really recommend you do them. You may have heard it over and over again, but practice makes perfect. And, once you practice for a solid eight weeks, it will be really easy to pick back up, even if you drop it for awhile.
 
 ## What Next?
 * Review the [Syllabus](https://github.com/chriszacny/ecapy102/wiki/Syllabus)
