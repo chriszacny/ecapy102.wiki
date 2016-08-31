@@ -7,6 +7,12 @@
 * **Office Hours:** Mondays 12-1 PM (Location TBD)
 * **Public HipChat Room:** ECAPY102
 
+## Class Resources
+    * [Python 3.5 Tutorial](https://docs.python.org/3/tutorial/index.html)
+    * [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
+    * [Google's Python Class](https://developers.google.com/edu/python/)
+    * [MIT Introduction to Computer Science using Python](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00sc-introduction-to-computer-science-and-programming-spring-2011/)
+
 ## Week 0
 **Setup / Python 3.5 Installation**
 * See [here](https://github.com/chriszacny/ecapy102/wiki/Pre-Class-Setup-Instructions) for pre-class setup instructions.
